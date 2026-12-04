@@ -1,0 +1,1 @@
+{"mcpServers":{"rds-readonly-agent":{"args":["/path/to/rds-readonly-agent/server.py"],"command":"python3","env":{}}}}
